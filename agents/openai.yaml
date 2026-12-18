@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文求职投递邮件与招聘私信"
+  short_description: "对照招聘要求和个人经历，评估岗位匹配度，起草可复制的投递邮件与私信"
+  default_prompt: "用 $career-outreach-write-zhw 对照下方 JD 和我的经历，评估匹配度，选出最能说明能力的项目并写一封中文投递邮件。"
